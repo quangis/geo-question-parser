@@ -93,7 +93,7 @@ class QuestionParser:
                 token_list.append(word)
         sen = ' '.join(word.text for word in token_list).strip()  # Question in string without stopwords
         sen_Clean = self.word2num(sen)  # Convert numeric words into digit numbers
-        result['replaceQ'] = re.sub('\s+', ' ', sen_Clean).strip()
+        result['replaceQ'] = re.sub(r'\s+', ' ', sen_Clean).strip()
         # print('replaceQ\n', result['replaceQ'])
 
         # [X] Identify Core Concepts
